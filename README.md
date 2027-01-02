@@ -9,10 +9,7 @@
 - Стадия рынка: Растущий
 - Тренд импорта: растёт
 - Прогноз: Умеренно позитивный прогноз
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 125 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 292241, 292242, 292243, 292249
 - Коды ОКПД2: 20.14.42
 
@@ -34,6 +31,32 @@
 5. Анализ экспорта
 6. Прогнозирование рынка аминокислот в России
 
+## Соседние рынки
+
+- [Ферменты](https://tebiz.ru/mi/rynok-fermentov-v-rossii)
+- [Ферменты и ферментные препараты](https://tebiz.ru/mi/rynok-fermenty-i-fermentnykh-preparatov-v-rossii)
+- [Кормовые ферменты](https://tebiz.ru/mi/rynok-kormovykh-fermentov-v-rossii)
+- [Кормовые аминокислоты](https://tebiz.ru/mi/rynok-kormovykh-aminokislot-v-rossii)
+- [Провитамины и витамины](https://tebiz.ru/mi/rynok-provitaminov-i-vitaminov-v-rossii)
+- [Витамин C](https://tebiz.ru/mi/rynok-vitamina-c-v-rossii)
+- [Биохимические анализаторы](https://tebiz.ru/mi/rynok-biokhimicheskikh-analizatorov-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -44,6 +67,7 @@
 
 - **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
 - **Версия 2026.2** (30.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.1** (02.01.2027): обновление паспорта рынка и рыночных данных Tebiz Group.
 
 ## Лицензия
 
