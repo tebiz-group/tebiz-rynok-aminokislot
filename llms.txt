@@ -1,6 +1,6 @@
 # Аминокислоты — Tebiz Group
 
-> Аминокислоты: паспорт рынка, тренды, состав исследования и сигналы. Версия 2026.2.
+> Аминокислоты: паспорт рынка, тренды, состав исследования и сигналы. Версия 2027.1.
 > Страница рынка: https://tebiz.ru/mi/rynok-aminokislot-v-rossii
 
 ## Паспорт рынка
@@ -8,10 +8,7 @@
 - Стадия рынка: Растущий
 - Тренд импорта: растёт
 - Прогноз: Умеренно позитивный прогноз
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 125 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 292241, 292242, 292243, 292249
 - Коды ОКПД2: 20.14.42
 
@@ -28,6 +25,22 @@
 - Анализ импорта
 - Анализ экспорта
 - Прогнозирование рынка аминокислот в России
+
+## Соседние рынки
+
+- Ферменты — https://tebiz.ru/mi/rynok-fermentov-v-rossii
+- Ферменты и ферментные препараты — https://tebiz.ru/mi/rynok-fermenty-i-fermentnykh-preparatov-v-rossii
+- Кормовые ферменты — https://tebiz.ru/mi/rynok-kormovykh-fermentov-v-rossii
+- Кормовые аминокислоты — https://tebiz.ru/mi/rynok-kormovykh-aminokislot-v-rossii
+- Провитамины и витамины — https://tebiz.ru/mi/rynok-provitaminov-i-vitaminov-v-rossii
+- Витамин C — https://tebiz.ru/mi/rynok-vitamina-c-v-rossii
+- Биохимические анализаторы — https://tebiz.ru/mi/rynok-biokhimicheskikh-analizatorov-v-rossii
+
+## Справочные материалы
+
+- Глоссарий терминов анализа рынка — https://github.com/tebiz-group/tebiz-glossarij-rynkov
+- Методика расчёта ёмкости рынка — https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti
+- Каталог рынков Tebiz — https://tebiz.ru/mi/
 
 ## Файлы
 
